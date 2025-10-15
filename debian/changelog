@@ -1,3 +1,10 @@
+pr2-chrony (0.5.5-focal) stable; urgency=low
+
+  * Rename to focal
+  * Adjust configuration files
+
+ -- Alexis Maldonado <amaldo@cs.uni-bremen.de>  Wed, 22 Nov 2023 10:16:24 +0000
+
 pr2-chrony (0.5.4-precise) stable; urgency=low
 
   * Incrementing to SVN: r831
